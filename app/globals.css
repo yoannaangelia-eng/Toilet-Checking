@@ -1,1 +1,144 @@
 @import "tailwindcss";
+
+@layer components {
+  /* Latar belakang hijau zaitun penuh */
+  .login-bg {
+    background-color: #576C32;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+  }
+
+  /* Kartu utama warna krem lembut */
+  .login-card {
+    background-color: #FDFCD7;
+    width: 100%;
+    max-width: 390px;
+    border-radius: 26px;
+    padding: 2.5rem 2.25rem 2rem;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16);
+  }
+
+  /* Judul CleanCheck Enterprise */
+  .login-title {
+    color: #365023;
+    font-size: 2.05rem;
+    font-weight: 700;
+    line-height: 1.15;
+    text-align: center;
+    letter-spacing: -0.01em;
+  }
+
+  /* Subjudul di bawah judul */
+  .login-subtitle {
+    color: #1A1A1A;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 0.65rem;
+    margin-bottom: 1.75rem;
+  }
+
+  /* Label di atas input */
+  .login-label {
+    display: block;
+    color: #1A1A1A;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 0.45rem;
+    padding-left: 0.25rem;
+  }
+
+  /* Kotak input & dropdown warna sage */
+  .login-input {
+    width: 100%;
+    background-color: #D3D9B5;
+    color: #2A3818;
+    font-size: 0.875rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 13px;
+    padding: 0.7rem 1rem;
+    outline: none;
+    transition: box-shadow 0.2s ease;
+  }
+
+  .login-input:focus {
+    box-shadow: 0 0 0 2px #576C32;
+  }
+
+  /* Tombol LOGIN/MASUK warna lime pastel */
+  .login-btn {
+    background-color: #E8F39C;
+    color: #1A1A1A;
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    border: none;
+    border-radius: 15px;
+    padding: 1.15rem 2.5rem;
+    cursor: pointer;
+    transition: transform 0.15s ease, background-color 0.2s ease;
+  }
+
+  .login-btn:hover:not(:disabled) {
+    background-color: #dfec86;
+    transform: translateY(-1px);
+  }
+
+  .login-btn:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+
+  .login-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  /* Garis pemisah & teks footer */
+  .login-divider {
+    border: none;
+    border-top: 1.5px solid #3A422E;
+    margin-top: 1.4rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .login-footer-text {
+    color: #1A1A1A;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  /* Lingkaran Penilaian B / C / K */
+.rating-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 800;
+  background-color: #4D612C;
+  color: #E8F39C;
+  border: 1.5px solid #3C4D20;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.rating-circle:hover {
+  transform: scale(1.06);
+}
+
+/* Saat lingkaran dipilih -> berubah warna menjadi #FFFDD0 */
+.rating-circle-active {
+  background-color: #FFFDD0;
+  color: #2E3F16;
+  border: 2px solid #4D612C;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+  transform: scale(1.08);
+}
+}
